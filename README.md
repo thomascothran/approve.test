@@ -22,7 +22,7 @@ The core function in `approve.test` is `verify`. Here's how to get started:
 ```clojure
 (ns a.test.namespace
   (:require [clojure.test :refer [deftest testing is]]
-            [tech.thomascothran.approve.test.alpha 
+            [tech.thomascothran.approve.test.alpha
              :refer [verify]]))
 
 (deftest my-test

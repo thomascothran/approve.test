@@ -34,6 +34,3 @@
      (let [previous-value (io/get-approved store opts)]
        (is (= previous-value value)
            "The previously received value should match the current value")))))
-
-(comment
-  (str *ns*))
